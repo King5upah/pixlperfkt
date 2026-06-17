@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support — PixlPerfkt</title>
+<meta name="description" content="Get help with PixlPerfkt, the pixel art editor for iPhone, iPad, and Mac.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%230f0f17'/%3E%3Crect x='2' y='2' width='5' height='5' fill='%23ff4d6d'/%3E%3Crect x='9' y='2' width='5' height='5' fill='%234dd2ff'/%3E%3Crect x='2' y='9' width='5' height='5' fill='%23ffd24d'/%3E%3Crect x='9' y='9' width='5' height='5' fill='%2371ff9d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0f0f17; --bg2:#161622; --card:#1c1c2b; --line:#2a2a3d;
+    --txt:#e9e9f2; --mut:#9a9ab2;
+    --pink:#ff4d6d; --cyan:#4dd2ff; --yellow:#ffd24d; --green:#71ff9d;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--bg); color:var(--txt);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.7; -webkit-font-smoothing:antialiased;
+    background-image:
+      linear-gradient(rgba(124,92,255,.04) 1px,transparent 1px),
+      linear-gradient(90deg,rgba(124,92,255,.04) 1px,transparent 1px);
+    background-size:24px 24px;
+  }
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  .pixel{font-family:"Press Start 2P",monospace;letter-spacing:1px;line-height:1.5}
+  a{color:var(--cyan);text-decoration:none}
+  a:hover{text-decoration:underline}
+
+  nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0;border-bottom:1px solid var(--line)}
+  .brand{display:flex;align-items:center;gap:12px;font-weight:700}
+  .brand a{display:flex;align-items:center;gap:12px;color:inherit;text-decoration:none}
+  .brand .logo{width:34px;height:34px;border-radius:7px;display:grid;grid-template-columns:1fr 1fr;overflow:hidden;border:1px solid var(--line)}
+  .brand .logo i{display:block}
+  .brand .logo i:nth-child(1){background:var(--pink)}
+  .brand .logo i:nth-child(2){background:var(--cyan)}
+  .brand .logo i:nth-child(3){background:var(--yellow)}
+  .brand .logo i:nth-child(4){background:var(--green)}
+  .brand b{font-size:15px}
+  nav a.nlink{color:var(--mut);text-decoration:none;font-size:14px;margin-left:22px}
+  nav a.nlink:hover{color:var(--txt)}
+
+  .doc{padding:52px 0 10px;max-width:680px;margin:0 auto}
+  .doc h1{font-size:clamp(24px,4.5vw,34px);color:#fff;margin-bottom:10px}
+  .doc .sub{color:var(--mut);font-size:17px;margin-bottom:26px}
+  .doc h2{color:#fff;font-size:18px;margin:34px 0 14px}
+  .doc h3{color:#fff;font-size:16px;margin:22px 0 4px}
+  .doc p{margin:8px 0}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin:20px 0}
+  .card p{margin:0 0 12px}
+  .btn{display:inline-flex;align-items:center;gap:9px;padding:13px 20px;border-radius:12px;
+    text-decoration:none;font-weight:600;font-size:15px;background:var(--pink);color:#1a0410;transition:.15s}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(255,77,109,.3);text-decoration:none}
+
+  footer{margin-top:54px;border-top:1px solid var(--line);padding:34px 0;color:var(--mut);font-size:14px}
+  footer .frow{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;align-items:center}
+  footer a{color:var(--mut);text-decoration:none}
+  footer a:hover{color:var(--cyan)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <nav>
+    <div class="brand">
+      <a href="../">
+        <span class="logo"><i></i><i></i><i></i><i></i></span>
+        <b>PixlPerfkt</b>
+      </a>
+    </div>
+    <div>
+      <a class="nlink" href="../">Home</a>
+      <a class="nlink" href="../privacy/">Privacy</a>
+    </div>
+  </nav>
+
+  <article class="doc">
+    <h1 class="pixel">Support</h1>
+    <p class="sub">Need a hand? We're happy to help.</p>
+
+    <div class="card">
+      <p><strong>Email us</strong> — we usually reply within a couple of business days.</p>
+      <a class="btn" href="mailto:rodolfo@5sun.gg?subject=PixlPerfkt%20support">rodolfo@5sun.gg</a>
+    </div>
+
+    <h2>Frequently asked</h2>
+
+    <h3>Where are my projects stored?</h3>
+    <p>On your device. If you enable iCloud, they also sync to your personal iCloud Drive so they're available across your iPhone, iPad, and Mac. The developer never has access to them.</p>
+
+    <h3>Does it work offline?</h3>
+    <p>Yes. PixlPerfkt is fully offline — it makes no network requests and includes no analytics, tracking, or ads.</p>
+
+    <h3>How do I export my art?</h3>
+    <p>Open a project and tap Export. You can export PNG at multiple scales, or every size variant at once as a single ZIP, then share it anywhere via the system share sheet.</p>
+
+    <h3>How do I use AR mode?</h3>
+    <p>On iPhone and iPad, tap the AR (ARKit) button in the canvas toolbar, grant camera access, then aim at a flat surface to place your canvas and paint it in augmented reality. AR requires a physical device and isn't available on Mac.</p>
+
+    <h3>Is it one purchase for all platforms?</h3>
+    <p>Yes. A single purchase unlocks PixlPerfkt on iPhone, iPad, and Mac. There are no in-app purchases or subscriptions.</p>
+
+    <h2>Still stuck?</h2>
+    <p>Email <a href="mailto:rodolfo@5sun.gg?subject=PixlPerfkt%20support">rodolfo@5sun.gg</a> with your device model and iOS/macOS version, and we'll get back to you.</p>
+  </article>
+
+  <footer>
+    <div class="frow">
+      <div>© 2026 King5upah · PixlPerfkt</div>
+      <div>
+        <a href="../">Home</a>
+        &nbsp;·&nbsp;
+        <a href="../privacy/">Privacy</a>
+        &nbsp;·&nbsp;
+        <a href="mailto:rodolfo@5sun.gg">rodolfo@5sun.gg</a>
+      </div>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>
